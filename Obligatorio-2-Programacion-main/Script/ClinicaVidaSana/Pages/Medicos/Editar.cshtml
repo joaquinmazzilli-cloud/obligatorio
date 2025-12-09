@@ -1,0 +1,77 @@
+﻿@page
+@model ClinicaVidaSana.Pages.Medicos.EditarModel
+@{
+    ViewData["Title"] = "Editar médico";
+}
+
+<h2 class="text-info">Editar médico</h2>
+
+<form method="post">
+    <input type="hidden" asp-for="Medico.Id" />
+
+    <div class="row">
+        <div class="col-md-6">
+            
+            <div class="mb-3">
+                <label asp-for="Medico.Nombre" class="form-label"></label>
+                <input asp-for="Medico.Nombre" class="form-control" />
+                <span asp-validation-for="Medico.Nombre" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Medico.Apellido" class="form-label"></label>
+                <input asp-for="Medico.Apellido" class="form-control" />
+                <span asp-validation-for="Medico.Apellido" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Medico.NumeroDocumento" class="form-label"></label>
+                <input asp-for="Medico.NumeroDocumento" class="form-control" />
+                <span asp-validation-for="Medico.NumeroDocumento" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Medico.Especialidad" class="form-label"></label>
+                <input asp-for="Medico.Especialidad" class="form-control" />
+                <span asp-validation-for="Medico.Especialidad" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Medico.Matricula" class="form-label"></label>
+                <input asp-for="Medico.Matricula" class="form-control" />
+                <span asp-validation-for="Medico.Matricula" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Medico.DiasAtencion" class="form-label"></label>
+                <input asp-for="Medico.DiasAtencion" class="form-control" />
+                <span asp-validation-for="Medico.DiasAtencion" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Medico.HorariosDisponibles" class="form-label"></label>
+                <input asp-for="Medico.HorariosDisponibles" class="form-control" />
+                <span asp-validation-for="Medico.HorariosDisponibles" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Medico.NombreUsuario" class="form-label"></label>
+                <input asp-for="Medico.NombreUsuario" class="form-control" />
+                <span asp-validation-for="Medico.NombreUsuario" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Medico.Contrasena" class="form-label"></label>
+                <input asp-for="Medico.Contrasena" class="form-control" />
+                <span asp-validation-for="Medico.Contrasena" class="text-danger"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Guardar cambios</button>
+            <a asp-page="Index" class="btn btn-secondary">Volver</a>
+        </div>
+    </div>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

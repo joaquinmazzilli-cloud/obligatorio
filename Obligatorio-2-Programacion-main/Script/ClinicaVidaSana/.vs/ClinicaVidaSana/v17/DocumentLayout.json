@@ -1,0 +1,932 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\pages\\pagos\\crear.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:pages\\pagos\\crear.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\pages\\consultas\\crear.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:pages\\consultas\\crear.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\pages\\pagos\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:pages\\pagos\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\pages\\medicos\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:pages\\medicos\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\pages\\pacientes\\crear.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:pages\\pacientes\\crear.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\pages\\medicos\\crear.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:pages\\medicos\\crear.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\pages\\consultas\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:pages\\consultas\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\pages\\medicos\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:pages\\medicos\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\pages\\pacientes\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:pages\\pacientes\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\pages\\pacientes\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:pages\\pacientes\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\modelos\\pago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:modelos\\pago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\datos\\turnosservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:datos\\turnosservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\pages\\pagos\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:pages\\pagos\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\pages\\pacientes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:pages\\pacientes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\pages\\medicos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:pages\\medicos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\pages\\consultas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:pages\\consultas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\pages\\pagos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:pages\\pagos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\modelos\\consultamedica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:modelos\\consultamedica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\pages\\pagos\\editar.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:pages\\pagos\\editar.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\pages\\consultas\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:pages\\consultas\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\pages\\medicos\\editar.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:pages\\medicos\\editar.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\pages\\consultas\\borrar.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:pages\\consultas\\borrar.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\pages\\consultas\\borrar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:pages\\consultas\\borrar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\pages\\consultas\\editar.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:pages\\consultas\\editar.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\migrations\\20251208202050_migraciondefinitiva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:migrations\\20251208202050_migraciondefinitiva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\modelos\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:modelos\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\pages\\login\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:pages\\login\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\pages\\login\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:pages\\login\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\modelos\\administrativo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:modelos\\administrativo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\images\\clinica.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:images\\clinica.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\clinicavidasana.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:clinicavidasana.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\pages\\reportes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:pages\\reportes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\pages\\medicos\\borrar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:pages\\medicos\\borrar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\pages\\pacientes\\borrar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:pages\\pacientes\\borrar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\pages\\pagos\\borrar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:pages\\pagos\\borrar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\pages\\medicos\\borrar.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:pages\\medicos\\borrar.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\modelos\\medico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:modelos\\medico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\pages\\pacientes\\borrar.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:pages\\pacientes\\borrar.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\pages\\medicos\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:pages\\medicos\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\pages\\pacientes\\editar.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:pages\\pacientes\\editar.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\pages\\pagos\\borrar.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:pages\\pagos\\borrar.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\pages\\pacientes\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:pages\\pacientes\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\pages\\reportes\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:pages\\reportes\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\pages\\pagos\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:pages\\pagos\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\pages\\consultas\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:pages\\consultas\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\migrations\\20251208050147_inicialclinicavidasana.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:migrations\\20251208050147_inicialclinicavidasana.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\modelos\\paciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:modelos\\paciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\datos\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:datos\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|c:\\users\\joaqu\\downloads\\obligatorio-2-programacion-main\\obligatorio-2-programacion-main\\script\\clinicavidasana\\migrations\\20251208175907_migracionfinal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A48C21-0067-4BFF-8EF2-FAAE848377F0}|ClinicaVidaSana.csproj|solutionrelative:migrations\\20251208175907_migracionfinal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Crear.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Pacientes\\Crear.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Pacientes\\Crear.cshtml.cs",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Pacientes\\Crear.cshtml.cs",
+              "RelativeToolTip": "Pages\\Pacientes\\Crear.cshtml.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:52:44.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Crear.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Consultas\\Crear.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Consultas\\Crear.cshtml.cs",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Consultas\\Crear.cshtml.cs",
+              "RelativeToolTip": "Pages\\Consultas\\Crear.cshtml.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAA9wCMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:52:44.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Crear.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Medicos\\Crear.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Medicos\\Crear.cshtml.cs",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Medicos\\Crear.cshtml.cs",
+              "RelativeToolTip": "Pages\\Medicos\\Crear.cshtml.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAmwAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:52:43.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Editar.cshtml",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Medicos\\Editar.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Medicos\\Editar.cshtml",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Medicos\\Editar.cshtml",
+              "RelativeToolTip": "Pages\\Medicos\\Editar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T17:52:44.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Crear.cshtml",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Pagos\\Crear.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Pagos\\Crear.cshtml",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Pagos\\Crear.cshtml",
+              "RelativeToolTip": "Pages\\Pagos\\Crear.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAACkAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T17:52:44.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Crear.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Pagos\\Crear.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Pagos\\Crear.cshtml.cs",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Pagos\\Crear.cshtml.cs",
+              "RelativeToolTip": "Pages\\Pagos\\Crear.cshtml.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAADoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:52:44.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Crear.cshtml",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Consultas\\Crear.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Consultas\\Crear.cshtml",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Consultas\\Crear.cshtml",
+              "RelativeToolTip": "Pages\\Consultas\\Crear.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADEAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T17:52:44.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Crear.cshtml",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Medicos\\Crear.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Medicos\\Crear.cshtml",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Medicos\\Crear.cshtml",
+              "RelativeToolTip": "Pages\\Medicos\\Crear.cshtml",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAEEAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T17:52:44.269Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Editar.cshtml",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Pacientes\\Editar.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Pacientes\\Editar.cshtml",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Pacientes\\Editar.cshtml",
+              "RelativeToolTip": "Pages\\Pacientes\\Editar.cshtml",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T17:52:44.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Crear.cshtml",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Pacientes\\Crear.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Pacientes\\Crear.cshtml",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Pacientes\\Crear.cshtml",
+              "RelativeToolTip": "Pages\\Pacientes\\Crear.cshtml",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAAEEAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T17:52:44.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Pago.cs",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Modelos\\Pago.cs",
+              "RelativeDocumentMoniker": "Modelos\\Pago.cs",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Modelos\\Pago.cs",
+              "RelativeToolTip": "Modelos\\Pago.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAgwAUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:52:44.462Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Medicos\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Medicos\\Index.cshtml",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Medicos\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Medicos\\Index.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAC4AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T17:52:44.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TurnosService.cs",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Datos\\TurnosService.cs",
+              "RelativeDocumentMoniker": "Datos\\TurnosService.cs",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Datos\\TurnosService.cs",
+              "RelativeToolTip": "Datos\\TurnosService.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:52:44.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Editar.cshtml",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Pagos\\Editar.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Pagos\\Editar.cshtml",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Pagos\\Editar.cshtml",
+              "RelativeToolTip": "Pages\\Pagos\\Editar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T17:52:44.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Pacientes\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Pacientes\\Index.cshtml",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Pacientes\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Pacientes\\Index.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAACwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T17:52:44.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Consultas\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Consultas\\Index.cshtml",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Consultas\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Consultas\\Index.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAACwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T17:52:44.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Pagos\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Pagos\\Index.cshtml",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Pagos\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Pagos\\Index.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAACwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T17:52:44.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ConsultaMedica.cs",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Modelos\\ConsultaMedica.cs",
+              "RelativeDocumentMoniker": "Modelos\\ConsultaMedica.cs",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Modelos\\ConsultaMedica.cs",
+              "RelativeToolTip": "Modelos\\ConsultaMedica.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwAgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:52:43.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Editar.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Medicos\\Editar.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Medicos\\Editar.cshtml.cs",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Medicos\\Editar.cshtml.cs",
+              "RelativeToolTip": "Pages\\Medicos\\Editar.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:52:44.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Editar.cshtml",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Consultas\\Editar.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Consultas\\Editar.cshtml",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Consultas\\Editar.cshtml",
+              "RelativeToolTip": "Pages\\Consultas\\Editar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T17:52:44.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Editar.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Pagos\\Editar.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Pagos\\Editar.cshtml.cs",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Pagos\\Editar.cshtml.cs",
+              "RelativeToolTip": "Pages\\Pagos\\Editar.cshtml.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAgwD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:52:44.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Borrar.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Consultas\\Borrar.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Consultas\\Borrar.cshtml.cs",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Consultas\\Borrar.cshtml.cs",
+              "RelativeToolTip": "Pages\\Consultas\\Borrar.cshtml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA4wCUAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:52:43.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Borrar.cshtml",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Consultas\\Borrar.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Consultas\\Borrar.cshtml",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Consultas\\Borrar.cshtml",
+              "RelativeToolTip": "Pages\\Consultas\\Borrar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T17:52:44.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Editar.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Consultas\\Editar.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Consultas\\Editar.cshtml.cs",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Consultas\\Editar.cshtml.cs",
+              "RelativeToolTip": "Pages\\Consultas\\Editar.cshtml.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBMAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:52:43.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-08T17:52:44.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Administrativo.cs",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Modelos\\Administrativo.cs",
+              "RelativeDocumentMoniker": "Modelos\\Administrativo.cs",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Modelos\\Administrativo.cs",
+              "RelativeToolTip": "Modelos\\Administrativo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:52:43.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADUAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T17:52:44.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "20251208202050_MigracionDefinitiva.cs",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Migrations\\20251208202050_MigracionDefinitiva.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251208202050_MigracionDefinitiva.cs",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Migrations\\20251208202050_MigracionDefinitiva.cs",
+              "RelativeToolTip": "Migrations\\20251208202050_MigracionDefinitiva.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T20:20:51.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwA4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T18:06:22.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Persona.cs",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Modelos\\Persona.cs",
+              "RelativeDocumentMoniker": "Modelos\\Persona.cs",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Modelos\\Persona.cs",
+              "RelativeToolTip": "Modelos\\Persona.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:52:44.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:52:44.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T18:06:27.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Login\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Login\\Login.cshtml.cs",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Login\\Login.cshtml.cs",
+              "RelativeToolTip": "Pages\\Login\\Login.cshtml.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAkwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T19:16:22.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Login\\Login.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Login\\Login.cshtml",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Login\\Login.cshtml",
+              "RelativeToolTip": "Pages\\Login\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T19:16:05.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Clinica.png -  [Espa\u00F1ol (Espa\u00F1a, alfabetizaci\u00F3n internacional)] - PNG [1536x1024, 24 bits, PNG]",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Images\\Clinica.png",
+              "RelativeDocumentMoniker": "Images\\Clinica.png",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Images\\Clinica.png -  [Espa\u00F1ol (Espa\u00F1a, alfabetizaci\u00F3n internacional)] - PNG [1536x1024, 24 bits, PNG]",
+              "RelativeToolTip": "Images\\Clinica.png -  [Espa\u00F1ol (Espa\u00F1a, alfabetizaci\u00F3n internacional)] - PNG [1536x1024, 24 bits, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-12-08T18:59:33.484Z",
+              "EditorCaption": " -  [Espa\u00F1ol (Espa\u00F1a, alfabetizaci\u00F3n internacional)] - PNG [1536x1024, 24 bits, PNG]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ClinicaVidaSana.csproj",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\ClinicaVidaSana.csproj",
+              "RelativeDocumentMoniker": "ClinicaVidaSana.csproj",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\ClinicaVidaSana.csproj",
+              "RelativeToolTip": "ClinicaVidaSana.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-08T17:52:43.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Reportes\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Reportes\\Index.cshtml",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Reportes\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Reportes\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T17:52:44.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Borrar.cshtml",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Medicos\\Borrar.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Medicos\\Borrar.cshtml",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Medicos\\Borrar.cshtml",
+              "RelativeToolTip": "Pages\\Medicos\\Borrar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T17:52:43.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Borrar.cshtml",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Pacientes\\Borrar.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Pacientes\\Borrar.cshtml",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Pacientes\\Borrar.cshtml",
+              "RelativeToolTip": "Pages\\Pacientes\\Borrar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T17:52:44.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Borrar.cshtml",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Pagos\\Borrar.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Pagos\\Borrar.cshtml",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Pagos\\Borrar.cshtml",
+              "RelativeToolTip": "Pages\\Pagos\\Borrar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T17:52:44.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Borrar.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Medicos\\Borrar.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Medicos\\Borrar.cshtml.cs",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Medicos\\Borrar.cshtml.cs",
+              "RelativeToolTip": "Pages\\Medicos\\Borrar.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:52:44.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Medico.cs",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Modelos\\Medico.cs",
+              "RelativeDocumentMoniker": "Modelos\\Medico.cs",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Modelos\\Medico.cs",
+              "RelativeToolTip": "Modelos\\Medico.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA1wBwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:52:44.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "20251208175907_MigracionFinal.cs",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Migrations\\20251208175907_MigracionFinal.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251208175907_MigracionFinal.cs",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Migrations\\20251208175907_MigracionFinal.cs",
+              "RelativeToolTip": "Migrations\\20251208175907_MigracionFinal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:59:07.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Borrar.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Pacientes\\Borrar.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Pacientes\\Borrar.cshtml.cs",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Pacientes\\Borrar.cshtml.cs",
+              "RelativeToolTip": "Pages\\Pacientes\\Borrar.cshtml.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAiwBUAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:52:44.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Medicos\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Medicos\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Medicos\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\Medicos\\Index.cshtml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:52:44.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Editar.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Pacientes\\Editar.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Pacientes\\Editar.cshtml.cs",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Pacientes\\Editar.cshtml.cs",
+              "RelativeToolTip": "Pages\\Pacientes\\Editar.cshtml.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAiwBYAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:52:44.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Borrar.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Pagos\\Borrar.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Pagos\\Borrar.cshtml.cs",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Pagos\\Borrar.cshtml.cs",
+              "RelativeToolTip": "Pages\\Pagos\\Borrar.cshtml.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAiwBYAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:52:44.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Pacientes\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Pacientes\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Pacientes\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\Pacientes\\Index.cshtml.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAYwBQAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:52:44.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Reportes\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Reportes\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Reportes\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\Reportes\\Index.cshtml.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAcwDoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:52:44.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Pagos\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Pagos\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Pagos\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\Pagos\\Index.cshtml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:52:44.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Consultas\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Consultas\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Pages\\Consultas\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\Consultas\\Index.cshtml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:52:44.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "20251208050147_InicialClinicaVidaSana.cs",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Migrations\\20251208050147_InicialClinicaVidaSana.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251208050147_InicialClinicaVidaSana.cs",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Migrations\\20251208050147_InicialClinicaVidaSana.cs",
+              "RelativeToolTip": "Migrations\\20251208050147_InicialClinicaVidaSana.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAYwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:52:44.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Paciente.cs",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Modelos\\Paciente.cs",
+              "RelativeDocumentMoniker": "Modelos\\Paciente.cs",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Modelos\\Paciente.cs",
+              "RelativeToolTip": "Modelos\\Paciente.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAYwB0AAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:52:44.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Datos\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Datos\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\joaqu\\Downloads\\Obligatorio-2-Programacion-main\\Obligatorio-2-Programacion-main\\Script\\ClinicaVidaSana\\Datos\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Datos\\ApplicationDbContext.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAYwBMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:52:44.843Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+﻿@page
+@model ClinicaVidaSana.Pages.Pagos.IndexModel
+@{
+    ViewData["Title"] = "Pagos";
+}
+
+<div class="card">
+    <div class="card-header">
+        <div class="row">
+            <div class="col-sm-6">
+                <h2 class="text-info">Pagos</h2>
+            </div>
+            <div class="col-sm-6 text-end">
+                <a asp-page="Crear" class="btn btn-primary">Registrar pago</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="card-body">
+        @if (Model.Pagos.Any())
+        {
+            <table class="table table-striped border">
+                <thead class="table-secondary">
+                    <tr>
+                        <th>Fecha pago</th>
+                        <th>Paciente</th>
+                        <th>Médico</th>
+                        <th>Especialidad</th>
+                        <th>Monto</th>
+                        <th>Método</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                @foreach (var p in Model.Pagos)
+                {
+                    <tr>
+                        <td>@p.FechaPago.ToShortDateString()</td>
+                        <td>@($"{p.ConsultaMedica.Paciente.Apellido} {p.ConsultaMedica.Paciente.Nombre}")</td>
+                        <td>@($"{p.ConsultaMedica.Medico.Apellido} {p.ConsultaMedica.Medico.Nombre}")</td>
+                        <td>@p.ConsultaMedica.Medico.Especialidad</td>
+                        <td>@p.Monto</td>
+                        <td>@p.MetodoPago</td>
+                        <td>
+                            
+                            <a asp-page="Borrar" asp-route-id="@p.IdPago" class="btn btn-danger btn-sm">Eliminar</a>
+                        </td>
+                    </tr>
+                }
+                </tbody>
+            </table>
+        }
+        else
+        {
+            <p>No hay pagos registrados.</p>
+        }
+    </div>
+</div>

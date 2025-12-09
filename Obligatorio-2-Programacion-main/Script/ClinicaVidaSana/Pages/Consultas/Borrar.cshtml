@@ -1,0 +1,22 @@
+﻿@page
+@model ClinicaVidaSana.Pages.Consultas.BorrarModel
+@{
+    ViewData["Title"] = "Eliminar consulta";
+}
+
+<h2 class="text-danger">Eliminar consulta</h2>
+
+<h4>¿Eliminar la siguiente consulta?</h4>
+
+<div>
+    <p><strong>Fecha:</strong> @Model.Consulta.FechaConsulta.ToShortDateString()</p>
+    <p><strong>Hora:</strong> @Model.Consulta.HoraConsulta</p>
+    <p><strong>Paciente:</strong> @Model.Consulta.Paciente.Apellido @Model.Consulta.Paciente.Nombre</p>
+    <p><strong>Médico:</strong> @Model.Consulta.Medico.Apellido @Model.Consulta.Medico.Nombre (@Model.Consulta.Medico.Especialidad)</p>
+</div>
+
+<form method="post">
+    <input type="hidden" asp-for="Consulta.IdConsulta" />
+    <button type="submit" class="btn btn-danger">Eliminar</button>
+    <a asp-page="Index" class="btn btn-secondary">Cancelar</a>
+</form>

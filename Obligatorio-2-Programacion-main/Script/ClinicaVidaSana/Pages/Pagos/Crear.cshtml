@@ -1,0 +1,50 @@
+﻿@page
+@model ClinicaVidaSana.Pages.Pagos.CrearModel
+@{
+    ViewData["Title"] = "Registrar pago";
+}
+
+<h2 class="text-info">Registrar pago de consulta</h2>
+
+<form method="post">
+    <div class="row">
+        <div class="col-md-8">
+            <div class="mb-3">
+                <label asp-for="Pago.ConsultaMedicaId" class="form-label">Consulta</label>
+                <select asp-for="Pago.ConsultaMedicaId" class="form-select" asp-items="Model.ConsultasSelect">
+                    <option value="">-- Seleccione consulta --</option>
+                </select>
+                <span asp-validation-for="Pago.ConsultaMedicaId" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Pago.FechaPago" class="form-label"></label>
+                <input asp-for="Pago.FechaPago" class="form-control" />
+                <span asp-validation-for="Pago.FechaPago" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Pago.Monto" class="form-label"></label>
+                <input asp-for="Pago.Monto" class="form-control" />
+                <span asp-validation-for="Pago.Monto" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Pago.MetodoPago" class="form-label"></label>
+                <select asp-for="Pago.MetodoPago" class="form-select">
+                    <option value="efectivo">Efectivo</option>
+                    <option value="débito">Débito</option>
+                    <option value="crédito">Crédito</option>
+                </select>
+                <span asp-validation-for="Pago.MetodoPago" class="text-danger"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Guardar</button>
+            <a asp-page="Index" class="btn btn-secondary">Volver</a>
+        </div>
+    </div>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

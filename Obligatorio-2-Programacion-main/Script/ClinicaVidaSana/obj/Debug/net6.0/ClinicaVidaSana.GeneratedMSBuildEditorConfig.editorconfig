@@ -1,0 +1,117 @@
+is_global = true
+build_property.TargetFramework = net6.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = ClinicaVidaSana
+build_property.RootNamespace = ClinicaVidaSana
+build_property.ProjectDir = C:\Users\joaqu\Downloads\Obligatorio-2-Programacion-main\Obligatorio-2-Programacion-main\Script\ClinicaVidaSana\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 6.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\joaqu\Downloads\Obligatorio-2-Programacion-main\Obligatorio-2-Programacion-main\Script\ClinicaVidaSana
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 6.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/joaqu/Downloads/Obligatorio-2-Programacion-main/Obligatorio-2-Programacion-main/Script/ClinicaVidaSana/Pages/Consultas/Borrar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ29uc3VsdGFzXEJvcnJhci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/joaqu/Downloads/Obligatorio-2-Programacion-main/Obligatorio-2-Programacion-main/Script/ClinicaVidaSana/Pages/Consultas/Crear.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ29uc3VsdGFzXENyZWFyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/joaqu/Downloads/Obligatorio-2-Programacion-main/Obligatorio-2-Programacion-main/Script/ClinicaVidaSana/Pages/Consultas/Editar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ29uc3VsdGFzXEVkaXRhci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/joaqu/Downloads/Obligatorio-2-Programacion-main/Obligatorio-2-Programacion-main/Script/ClinicaVidaSana/Pages/Consultas/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ29uc3VsdGFzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/joaqu/Downloads/Obligatorio-2-Programacion-main/Obligatorio-2-Programacion-main/Script/ClinicaVidaSana/Pages/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXJyb3IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/joaqu/Downloads/Obligatorio-2-Programacion-main/Obligatorio-2-Programacion-main/Script/ClinicaVidaSana/Pages/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/joaqu/Downloads/Obligatorio-2-Programacion-main/Obligatorio-2-Programacion-main/Script/ClinicaVidaSana/Pages/Login/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTG9naW5cTG9naW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/joaqu/Downloads/Obligatorio-2-Programacion-main/Obligatorio-2-Programacion-main/Script/ClinicaVidaSana/Pages/Medicos/Borrar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTWVkaWNvc1xCb3JyYXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/joaqu/Downloads/Obligatorio-2-Programacion-main/Obligatorio-2-Programacion-main/Script/ClinicaVidaSana/Pages/Medicos/Crear.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTWVkaWNvc1xDcmVhci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/joaqu/Downloads/Obligatorio-2-Programacion-main/Obligatorio-2-Programacion-main/Script/ClinicaVidaSana/Pages/Medicos/Editar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTWVkaWNvc1xFZGl0YXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/joaqu/Downloads/Obligatorio-2-Programacion-main/Obligatorio-2-Programacion-main/Script/ClinicaVidaSana/Pages/Medicos/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTWVkaWNvc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/joaqu/Downloads/Obligatorio-2-Programacion-main/Obligatorio-2-Programacion-main/Script/ClinicaVidaSana/Pages/Pacientes/Borrar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUGFjaWVudGVzXEJvcnJhci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/joaqu/Downloads/Obligatorio-2-Programacion-main/Obligatorio-2-Programacion-main/Script/ClinicaVidaSana/Pages/Pacientes/Crear.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUGFjaWVudGVzXENyZWFyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/joaqu/Downloads/Obligatorio-2-Programacion-main/Obligatorio-2-Programacion-main/Script/ClinicaVidaSana/Pages/Pacientes/Editar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUGFjaWVudGVzXEVkaXRhci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/joaqu/Downloads/Obligatorio-2-Programacion-main/Obligatorio-2-Programacion-main/Script/ClinicaVidaSana/Pages/Pacientes/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUGFjaWVudGVzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/joaqu/Downloads/Obligatorio-2-Programacion-main/Obligatorio-2-Programacion-main/Script/ClinicaVidaSana/Pages/Pagos/Borrar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUGFnb3NcQm9ycmFyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/joaqu/Downloads/Obligatorio-2-Programacion-main/Obligatorio-2-Programacion-main/Script/ClinicaVidaSana/Pages/Pagos/Crear.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUGFnb3NcQ3JlYXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/joaqu/Downloads/Obligatorio-2-Programacion-main/Obligatorio-2-Programacion-main/Script/ClinicaVidaSana/Pages/Pagos/Editar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUGFnb3NcRWRpdGFyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/joaqu/Downloads/Obligatorio-2-Programacion-main/Obligatorio-2-Programacion-main/Script/ClinicaVidaSana/Pages/Pagos/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUGFnb3NcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/joaqu/Downloads/Obligatorio-2-Programacion-main/Obligatorio-2-Programacion-main/Script/ClinicaVidaSana/Pages/Reportes/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUmVwb3J0ZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/joaqu/Downloads/Obligatorio-2-Programacion-main/Obligatorio-2-Programacion-main/Script/ClinicaVidaSana/Pages/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/joaqu/Downloads/Obligatorio-2-Programacion-main/Obligatorio-2-Programacion-main/Script/ClinicaVidaSana/Pages/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/joaqu/Downloads/Obligatorio-2-Programacion-main/Obligatorio-2-Programacion-main/Script/ClinicaVidaSana/Pages/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/joaqu/Downloads/Obligatorio-2-Programacion-main/Obligatorio-2-Programacion-main/Script/ClinicaVidaSana/Pages/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-s6c4o2idhd

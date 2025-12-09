@@ -1,0 +1,59 @@
+﻿@page
+@model ClinicaVidaSana.Pages.Pacientes.IndexModel
+@{
+    ViewData["Title"] = "Pacientes";
+}
+
+<div class="card">
+    <div class="card-header">
+        <div class="row">
+            <div class="col-sm-6">
+                <h2 class="text-info">Listado de pacientes</h2>
+            </div>
+            <div class="col-sm-6 text-end">
+                <a asp-page="Crear" class="btn btn-primary">Nuevo paciente</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="card-body">
+        @if (Model.Pacientes.Any())
+        {
+            <table class="table table-striped border">
+                <thead class="table-secondary">
+                    <tr>
+                        <th>@Html.DisplayNameFor(m => m.Pacientes[0].Id)</th>
+                        <th>@Html.DisplayNameFor(m => m.Pacientes[0].Nombre)</th>
+                        <th>@Html.DisplayNameFor(m => m.Pacientes[0].Apellido)</th>
+                        <th>@Html.DisplayNameFor(m => m.Pacientes[0].NumeroDocumento)</th>
+                        <th>@Html.DisplayNameFor(m => m.Pacientes[0].Telefono)</th>
+                        <th>@Html.DisplayNameFor(m => m.Pacientes[0].Email)</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                @foreach (var p in Model.Pacientes)
+                {
+                    <tr>
+                        <td>@p.Id</td>
+                        <td>@p.Nombre</td>
+                        <td>@p.Apellido</td>
+                        <td>@p.NumeroDocumento</td>
+                        <td>@p.Telefono</td>
+                        <td>@p.Email</td>
+                        <td>
+                            
+                            <a asp-page="Editar" asp-route-id="@p.Id" class="btn btn-success btn-sm">Editar</a>
+                            <a asp-page="Borrar" asp-route-id="@p.Id" class="btn btn-danger btn-sm">Eliminar</a>
+                        </td>
+                    </tr>
+                }
+                </tbody>
+            </table>
+        }
+        else
+        {
+            <p>No hay pacientes registrados.</p>
+        }
+    </div>
+</div>

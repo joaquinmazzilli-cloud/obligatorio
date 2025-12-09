@@ -1,0 +1,58 @@
+﻿@page
+@model ClinicaVidaSana.Pages.Consultas.EditarModel
+@{
+    ViewData["Title"] = "Editar consulta";
+}
+
+<h2 class="text-info">Editar consulta médica</h2>
+
+<form method="post">
+    <input type="hidden" asp-for="Consulta.IdConsulta" />
+
+    <div class="row">
+        <div class="col-md-6">
+
+            <div class="mb-3">
+                <label asp-for="Consulta.PacienteId" class="form-label">Paciente</label>
+                <select asp-for="Consulta.PacienteId" class="form-select" asp-items="Model.PacientesSelect"></select>
+                <span asp-validation-for="Consulta.PacienteId" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Consulta.MedicoId" class="form-label">Médico</label>
+                <select asp-for="Consulta.MedicoId" class="form-select" asp-items="Model.MedicosSelect"></select>
+                <span asp-validation-for="Consulta.MedicoId" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Consulta.FechaConsulta" class="form-label"></label>
+                <input asp-for="Consulta.FechaConsulta" class="form-control" />
+                <span asp-validation-for="Consulta.FechaConsulta" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Consulta.HoraConsulta" class="form-label"></label>
+                <input asp-for="Consulta.HoraConsulta" class="form-control" />
+                <span asp-validation-for="Consulta.HoraConsulta" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Consulta.EstadoConsulta" class="form-label"></label>
+                <select asp-for="Consulta.EstadoConsulta" class="form-select">
+                    <option value="Agendada">Agendada</option>
+                    <option value="Realizada">Realizada</option>
+                    <option value="Cancelada">Cancelada</option>
+                </select>
+                <span asp-validation-for="Consulta.EstadoConsulta" class="text-danger"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Guardar cambios</button>
+            <a asp-page="Index" class="btn btn-secondary">Volver</a>
+
+        </div>
+    </div>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

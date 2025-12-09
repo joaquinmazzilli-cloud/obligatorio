@@ -1,0 +1,57 @@
+﻿@page
+@model ClinicaVidaSana.Pages.Pagos.EditarModel
+@{
+    ViewData["Title"] = "Editar pago";
+}
+
+<h2 class="text-info">Editar pago</h2>
+
+<form method="post">
+    <input type="hidden" asp-for="Pago.IdPago" />
+    <input type="hidden" asp-for="Pago.ConsultaMedicaId" />
+
+    <div class="mb-3">
+        <p>
+            <strong>Consulta:</strong>
+            @Model.Pago.ConsultaMedica?.FechaConsulta.ToShortDateString()
+            @Model.Pago.ConsultaMedica?.HoraConsulta
+
+            - @Model.Pago.ConsultaMedica?.Paciente?.Apellido
+            @Model.Pago.ConsultaMedica?.Paciente?.Nombre
+
+            con @Model.Pago.ConsultaMedica?.Medico?.Apellido
+            (@Model.Pago.ConsultaMedica?.Medico?.Especialidad)
+
+            
+        </p>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Pago.FechaPago" class="form-label"></label>
+        <input asp-for="Pago.FechaPago" class="form-control" />
+        <span asp-validation-for="Pago.FechaPago" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Pago.Monto" class="form-label"></label>
+        <input asp-for="Pago.Monto" class="form-control" />
+        <span asp-validation-for="Pago.Monto" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Pago.MetodoPago" class="form-label"></label>
+        <select asp-for="Pago.MetodoPago" class="form-select">
+            <option value="efectivo">Efectivo</option>
+            <option value="débito">Débito</option>
+            <option value="crédito">Crédito</option>
+        </select>
+        <span asp-validation-for="Pago.MetodoPago" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Guardar cambios</button>
+    <a asp-page="Index" class="btn btn-secondary">Volver</a>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
+</form>

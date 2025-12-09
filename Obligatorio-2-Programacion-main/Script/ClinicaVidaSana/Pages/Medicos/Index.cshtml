@@ -1,0 +1,61 @@
+﻿@page
+@model ClinicaVidaSana.Pages.Medicos.IndexModel
+@{
+    ViewData["Title"] = "Médicos";
+}
+
+<div class="card">
+    <div class="card-header">
+        <div class="row">
+            <div class="col-sm-6">
+                <h2 class="text-info">Listado de médicos</h2>
+            </div>
+            <div class="col-sm-6 text-end">
+                <a asp-page="Crear" class="btn btn-primary">Nuevo médico</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="card-body">
+        @if (Model.Medicos.Any())
+        {
+            <table class="table table-striped border">
+                <thead class="table-secondary">
+                    <tr>
+                        <th>@Html.DisplayNameFor(m => m.Medicos[0].Id)</th>
+                        <th>@Html.DisplayNameFor(m => m.Medicos[0].Nombre)</th>
+                        <th>@Html.DisplayNameFor(m => m.Medicos[0].Apellido)</th>
+                        <th>@Html.DisplayNameFor(m => m.Medicos[0].Especialidad)</th>
+                        <th>@Html.DisplayNameFor(m => m.Medicos[0].Matricula)</th>
+                        <th>@Html.DisplayNameFor(m => m.Medicos[0].DiasAtencion)</th>
+                        <th>@Html.DisplayNameFor(m => m.Medicos[0].HorariosDisponibles)</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                @foreach (var m in Model.Medicos)
+                {
+                    <tr>
+                        <td>@m.Id</td>
+                        <td>@m.Nombre</td>
+                        <td>@m.Apellido</td>
+                        <td>@m.Especialidad</td>
+                        <td>@m.Matricula</td>
+                        <td>@m.DiasAtencion</td>
+                        <td>@m.HorariosDisponibles</td>
+                        <td>
+                            
+                            <a asp-page="Editar" asp-route-id="@m.Id" class="btn btn-success btn-sm">Editar</a>
+                            <a asp-page="Borrar" asp-route-id="@m.Id" class="btn btn-danger btn-sm">Eliminar</a>
+                        </td>
+                    </tr>
+                }
+                </tbody>
+            </table>
+        }
+        else
+        {
+            <p>No hay médicos registrados.</p>
+        }
+    </div>
+</div>

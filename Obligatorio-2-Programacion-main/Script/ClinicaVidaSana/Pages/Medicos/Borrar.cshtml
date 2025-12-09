@@ -1,0 +1,21 @@
+﻿@page
+@model ClinicaVidaSana.Pages.Medicos.BorrarModel
+@{
+    ViewData["Title"] = "Eliminar médico";
+}
+
+<h2 class="text-danger">Eliminar médico</h2>
+
+<h4>¿Estás seguro de que quieres eliminar este médico?</h4>
+
+<div>
+    <h5>@Model.Medico.Nombre @Model.Medico.Apellido</h5>
+    <p><strong>Especialidad:</strong> @Model.Medico.Especialidad</p>
+    <p><strong>Matrícula:</strong> @Model.Medico.Matricula</p>
+</div>
+
+<form method="post">
+    <input type="hidden" asp-for="Medico.Id" />
+    <button type="submit" class="btn btn-danger">Eliminar</button>
+    <a asp-page="Index" class="btn btn-secondary">Cancelar</a>
+</form>

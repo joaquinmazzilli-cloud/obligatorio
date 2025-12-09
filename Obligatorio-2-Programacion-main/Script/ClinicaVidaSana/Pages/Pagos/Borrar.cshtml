@@ -1,0 +1,27 @@
+﻿@page
+@model ClinicaVidaSana.Pages.Pagos.BorrarModel
+@{
+    ViewData["Title"] = "Eliminar pago";
+}
+
+<h2 class="text-danger">Eliminar pago</h2>
+
+<h4>¿Eliminar el siguiente pago?</h4>
+
+<div>
+    <p>
+        <strong>Consulta:</strong>
+        @Model.Pago.ConsultaMedica.FechaConsulta.ToShortDateString()
+        @Model.Pago.ConsultaMedica.HoraConsulta
+        - @Model.Pago.ConsultaMedica.Paciente.Apellido @Model.Pago.ConsultaMedica.Paciente.Nombre
+        con @Model.Pago.ConsultaMedica.Medico.Apellido (@Model.Pago.ConsultaMedica.Medico.Especialidad)
+    </p>
+    <p><strong>Monto:</strong> @Model.Pago.Monto</p>
+    <p><strong>Método:</strong> @Model.Pago.MetodoPago</p>
+</div>
+
+<form method="post">
+    <input type="hidden" asp-for="Pago.IdPago" />
+    <button type="submit" class="btn btn-danger">Eliminar</button>
+    <a asp-page="Index" class="btn btn-secondary">Cancelar</a>
+</form>

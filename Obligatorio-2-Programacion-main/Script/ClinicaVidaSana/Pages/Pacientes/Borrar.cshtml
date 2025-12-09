@@ -1,0 +1,22 @@
+﻿@page
+@model ClinicaVidaSana.Pages.Pacientes.BorrarModel
+@{
+    ViewData["Title"] = "Eliminar paciente";
+}
+
+<h2 class="text-danger">Eliminar paciente</h2>
+
+<h4>¿Estás seguro de que quieres eliminar este paciente?</h4>
+
+<div>
+    <h5>@Model.Paciente.Nombre @Model.Paciente.Apellido</h5>
+    <p><strong>Documento:</strong> @Model.Paciente.NumeroDocumento</p>
+    <p><strong>Teléfono:</strong> @Model.Paciente.Telefono</p>
+    <p><strong>Email:</strong> @Model.Paciente.Email</p>
+</div>
+
+<form method="post">
+    <input type="hidden" asp-for="Paciente.Id" />
+    <button type="submit" class="btn btn-danger">Eliminar</button>
+    <a asp-page="Index" class="btn btn-secondary">Cancelar</a>
+</form>
